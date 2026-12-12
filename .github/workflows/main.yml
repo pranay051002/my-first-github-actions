@@ -1,0 +1,13 @@
+name: my-first work flow
+on: push
+jobs :
+   job1 :
+      name : JOB1
+      runs-on: ubuntu-latest
+    steps :
+      - name : my first commit
+      run : echo" my_first_commit"
+   
+
+
+  
