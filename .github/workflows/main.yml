@@ -1,5 +1,7 @@
-name: my-first work flow
-on: push
+name: my-first work flow 
+
+on : push
+
 jobs :
    job1 :
       name : JOB1
