@@ -1,5 +1,4 @@
-name: my-first work flow
-
+name: my-first-work-flow
 on: push
 
 jobs:
